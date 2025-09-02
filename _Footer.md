@@ -1,0 +1,1 @@
+te iedragāšu brango kājeni.
