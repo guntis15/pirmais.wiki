@@ -1,0 +1,1 @@
+Šajā lapā tiks detalizēti aprakstīts projekts.
